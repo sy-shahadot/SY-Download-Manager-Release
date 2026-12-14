@@ -1,0 +1,5 @@
+# Installers, zips and signatures stay out of this public repo. Add them to GitHub Releases by hand.
+*.exe
+*.zip
+*.sig
+release-files/
