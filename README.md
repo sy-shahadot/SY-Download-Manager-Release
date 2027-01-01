@@ -3,11 +3,12 @@
 A fast, calm download manager for Windows: several connections per file, pause and resume that survive
 crashes and restarts, byte-exact results, torrents, streaming video, a site grabber, queues and a scheduler.
 
-**Latest version:** v0.10.2 · **Windows:** 10 or 11 (64-bit) · No ads, no tracking, free.
+**Latest version:** v0.12.1 · **Windows:** 10 or 11 (64-bit) · No ads, no tracking, free.
 
 ## Download
 Get it from **[Releases](../../releases/latest)**:
 - `SY-Download-Manager-v…-Setup.exe`: the installer (no admin rights needed).
+- `SY-Download-Manager-v…-Offline-Setup.exe`: the same with everything inside (about 300 MB), for a PC without internet.
 - `SY-Download-Manager-Extension-v…-Chrome-Edge-Brave-Opera-Vivaldi.zip`: the browser extension for
   Chromium browsers.
 - `SY-Download-Manager-Extension-v…-Firefox.zip`: the browser extension for Firefox.
